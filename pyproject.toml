@@ -1,0 +1,19 @@
+[project]
+name = "langchain-certification"
+version = "0.1.0"
+description = "My study projects for the LangChain certification (LangChain Academy courses)."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.3.10",
+    "langchain-openai>=1.7.3",
+    "langchain-tavily>=0.2.13",
+    "langgraph>=1.0.3",
+    "python-dotenv>=1.2.0",
+    "streamlit>=1.67.0",
+    "truststore>=0.10.5",
+]
+
+[tool.uv]
+# Use the operating system certificates (needed behind antivirus/proxy HTTPS inspection)
+native-tls = true
